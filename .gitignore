@@ -1,0 +1,9 @@
+# SQLite / LangGraph checkpoints (local DB — not shared)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Generated research reports under reports/ are tracked on purpose.
+# (Do not add rules like reports/*.md here.)
